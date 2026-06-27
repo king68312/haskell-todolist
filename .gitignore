@@ -1,0 +1,7 @@
+cat << 'EOF' > .gitignore
+dist-newstyle/
+.ghc.environment.*
+*.stat
+*.hp
+*.prof
+EOF
